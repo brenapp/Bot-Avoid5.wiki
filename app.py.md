@@ -1,5 +1,5 @@
 This script is imported by:
-* [`app.py`](https://github.com/MayorMonty/Bot-Avoid5/wiki/app.py)
+* [`submissions.py`](https://github.com/MayorMonty/Bot-Avoid5/wiki/submissions.py)
 * [`comments.py`](https://github.com/MayorMonty/Bot-Avoid5/wiki/comments.py)
 
 
