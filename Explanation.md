@@ -5,4 +5,7 @@ In the root of this repo, there is a file called [`config.py`](https://github.co
 
 Now, in [`act/`](https://github.com/MayorMonty/Bot-Avoid5/tree/master/act) there are 5 files: `app.py`, which has initialization and PRAW object creation stuff, `comments.py`, which is responsible for monitoring the subreddit for new comments and checking them, `submissions.py`, which does the same for submissions, `helpers.py` which contains helper functions, and the (currently) nonfunctional one, `update.py`, which checks the marked comments and posts, and reevaluates them, deleting the posts which no longer should exist.
 
-During program execution, and file named `marked.csv` should be created, which contains all the marked files 
+During program execution, a file named `marked.csv` should be created, which contains all the marked comments and submissions, in the format `<id>,<thing: comment or submission>`. This is a working document, and when posts are deleted, they should be removed from this file
+
+
+If you want to know more about each file, I go line by line for each one, check the sidebar.
