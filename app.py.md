@@ -43,10 +43,12 @@ That string is the User Agent, which follows Reddit's API Guidelines
 ```python
 reddit.set_oauth_app_info(app["CLIENT_ID"], app["CLIENT_SECRET"], app["REDIRECT_URI"])
 ```
-Set the oauth information stored in `app.p` 
+Set the oauth information stored in `app.p`
+```python
 reddit.set_access_credentials(**access_information)
 ```
 Set the access credentials, usually gleaned from the authorization request, stored in `access.p`
+
 ```python
 print(helpers.color("Done", helpers.colors.OKGREEN))
 
